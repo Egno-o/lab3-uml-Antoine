@@ -1,0 +1,15 @@
+/workspaces/lab3-uml-Antoine/bin/Debug/net10.0/lab3-uml-Antoine
+/workspaces/lab3-uml-Antoine/bin/Debug/net10.0/lab3-uml-Antoine.deps.json
+/workspaces/lab3-uml-Antoine/bin/Debug/net10.0/lab3-uml-Antoine.runtimeconfig.json
+/workspaces/lab3-uml-Antoine/bin/Debug/net10.0/lab3-uml-Antoine.dll
+/workspaces/lab3-uml-Antoine/bin/Debug/net10.0/lab3-uml-Antoine.pdb
+/workspaces/lab3-uml-Antoine/obj/Debug/net10.0/lab3-uml-Antoine.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/lab3-uml-Antoine/obj/Debug/net10.0/lab3-uml-Antoine.AssemblyInfoInputs.cache
+/workspaces/lab3-uml-Antoine/obj/Debug/net10.0/lab3-uml-Antoine.AssemblyInfo.cs
+/workspaces/lab3-uml-Antoine/obj/Debug/net10.0/lab3-uml-Antoine.csproj.CoreCompileInputs.cache
+/workspaces/lab3-uml-Antoine/obj/Debug/net10.0/lab3-uml-Antoine.sourcelink.json
+/workspaces/lab3-uml-Antoine/obj/Debug/net10.0/lab3-uml-Antoine.dll
+/workspaces/lab3-uml-Antoine/obj/Debug/net10.0/refint/lab3-uml-Antoine.dll
+/workspaces/lab3-uml-Antoine/obj/Debug/net10.0/lab3-uml-Antoine.pdb
+/workspaces/lab3-uml-Antoine/obj/Debug/net10.0/lab3-uml-Antoine.genruntimeconfig.cache
+/workspaces/lab3-uml-Antoine/obj/Debug/net10.0/ref/lab3-uml-Antoine.dll
